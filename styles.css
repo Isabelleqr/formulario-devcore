@@ -1,0 +1,69 @@
+body{
+    margin:0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(100deg, rgba(36, 47, 107, 0.788), #110769);
+    color:rgb(192, 196, 199);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+header{
+    text-align: center;
+    padding: 30px;
+}
+header img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    border: 4px solid #030301;
+}
+header h1{
+    margin: 15px 0 5px;
+    font-size: 26px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+
+}
+header p{
+    margin: 5px;
+    font-size: 15px;
+    color: #dbdada;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style:oblique;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+    max-width: 400px;
+}
+.card{
+    background: rgba(25, 35, 39, 0.541);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+.card:hover{
+    transform: scale(1.10);
+}
+.card h2{
+    margin-bottom: 10px;
+}
+.card a{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 20px 60px;
+    background: #7899c4e1;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: bold;
+    color: #000000;
+}
+footer{
+    color: rgb(16, 61, 104);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    align-self:baseline;
+    padding-top: 150px;
+}
